@@ -1,0 +1,10 @@
+spring:
+    config:
+        activate:
+            on-profile: prod
+    application:
+        name: quotes-api-prod
+
+quotes:
+    storage: file
+    file-path: quotes.json

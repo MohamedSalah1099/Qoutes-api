@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+  application:
+    name: quotes-api-dev
+
+quotes:
+  storage: memory

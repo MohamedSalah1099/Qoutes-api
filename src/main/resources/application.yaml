@@ -1,0 +1,5 @@
+spring:
+    application:
+        name: quotes-api
+    profiles:
+        active: dev
